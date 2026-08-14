@@ -46,7 +46,3 @@ O site foi desenvolvido para se adaptar a diferentes tamanhos de tela, permitind
 
 * HTML5
 * CSS3
-
-## Demonstração
-
-[Visualizar o site](COLOQUE-AQUI-O-LINK-DO-GITHUB-PAGES)
